@@ -1,0 +1,9 @@
+Package: com.mellamocarl.keepstatus
+Name: KeepStatus
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Keeps the full iPadOS status bar visible in Split View by relocating hidden leading or trailing items to the other app when one side enters fullscreen.
+Maintainer: MeLlamoCarl
+Author: MeLlamoCarl
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
